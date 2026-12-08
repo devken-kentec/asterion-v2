@@ -27,7 +27,7 @@ public class MovimentoFinanceiroRecController {
 	@Autowired
 	private MovimentoFinanceiroRecService mfrs;
 	
-	@GetMapping("/listaReceita")
+	@GetMapping("/listarReceita")
 	public ResponseEntity<List<MovimentoFinanceiroRecDTO>> listarTodasReceitas(){
 		return ResponseEntity.ok(mfrs.listarTodasReceitas());      
 	}
